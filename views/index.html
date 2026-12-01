@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Watch it</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">Watch it</div>
+    <nav>
+      <a href="/" class="active">Home</a>
+      <a href="/contact" >Contact Us</a>
+      <a href="/support" >Support</a>
+    </nav>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button id="menuBtn" aria-label="Open menu">&#9776;</button>
+      <img src="/images/logo.svg" alt="Mechanical watch logo">
+      <h1>Watch it</h1>
+    </header>
+
+    <main class="content">
+      <section class="hero">
+        <h2>Classic watches, wound for life.</h2>
+        <p>Eight mechanical favourites, from dress watches to divers.</p>
+      </section>
+      <section class="grid" id="products"></section>
+    </main>
+  </div>
+
+  <div id="toast"></div>
+  <script src="/js/main.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

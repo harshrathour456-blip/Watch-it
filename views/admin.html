@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | Watch it</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">Watch it</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/support">Support</a>
+    </nav>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button id="menuBtn" aria-label="Open menu">&#9776;</button>
+      <img src="/images/logo.svg" alt="Mechanical watch logo">
+      <h1>Watch it</h1>
+    </header>
+
+    <main class="content">
+     
+      <div class="panel" id="loginBox">
+        <h2>Admin login</h2>
+        <p>Login to add new watches.</p>
+        <form id="loginForm">
+          <label for="username">Username</label>
+          <input id="username" type="text" required autocomplete="username">
+          <label for="password">Password</label>
+          <input id="password" type="password" required autocomplete="current-password">
+          <button class="btn" type="submit">Login</button>
+        </form>
+        <div class="msg" id="loginMsg" role="status"></div>
+      </div>
+
+      <div class="panel" id="addBox" hidden>
+        <h2>Add a watch</h2>
+        <p>The new watch appears on the home page.</p>
+        <form id="addForm">
+          <label for="wname">Name</label>
+          <input id="wname" type="text" required minlength="2" maxlength="60">
+          <label for="wprice">Price (₹)</label>
+          <input id="wprice" type="number" required min="1">
+          <label for="wdesc">Description</label>
+          <input id="wdesc" type="text" maxlength="150">
+          <label for="wcolor">Dial color</label>
+          <input id="wcolor" type="color" value="#1f3a5f">
+          <button class="btn" type="submit">Add watch</button>
+        </form>
+        <button class="btn" id="logoutBtn" type="button" style="margin-top:12px;width:100%">Logout</button>
+        <div class="msg" id="addMsg" role="status"></div>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast"></div>
+  <script src="/js/main.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

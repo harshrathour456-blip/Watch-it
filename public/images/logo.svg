@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- gear teeth -->
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#a98445" stroke-width="9" stroke-dasharray="7.3 7.3"/>
+  <circle cx="50" cy="50" r="38" fill="#12202d"/>
+  <circle cx="50" cy="50" r="31" fill="none" stroke="#a98445" stroke-width="1.5"/>
+  <!-- hour marks -->
+  <g stroke="#d9e0e6" stroke-width="2" stroke-linecap="round">
+    <line x1="50" y1="22" x2="50" y2="27"/><line x1="78" y1="50" x2="73" y2="50"/>
+    <line x1="50" y1="78" x2="50" y2="73"/><line x1="22" y1="50" x2="27" y2="50"/>
+  </g>
+  <!-- hour + minute hands (10:10) -->
+  <g stroke="#eef1f4" stroke-width="3" stroke-linecap="round">
+    <line x1="50" y1="50" x2="50" y2="33" transform="rotate(305 50 50)"/>
+    <line x1="50" y1="50" x2="50" y2="26" transform="rotate(60 50 50)"/>
+  </g>
+  <!-- second hand sweeps once a minute -->
+  <line x1="50" y1="56" x2="50" y2="24" stroke="#c9a15a" stroke-width="1.2" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="60s" repeatCount="indefinite"/>
+  </line>
+  <circle cx="50" cy="50" r="3" fill="#a98445"/>
+</svg>
